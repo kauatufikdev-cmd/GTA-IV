@@ -1,0 +1,141 @@
+/* 
+    * = TUDO
+*/
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    overflow: hidden;
+    background:
+        linear-gradient(180deg, rgba(13, 20, 45, 0.15), rgba(13, 20, 45, 0.85)),
+        url("imgs/background2.jpg"),
+        linear-gradient(135deg, #151b38 0%, #293c74 55%, #ce4a80 100%);
+    background-size: cover;
+    background-position: center;
+}
+
+.nome {
+    color: #ff3cac;
+    font-size: clamp(96px, 18vw, 360px);
+    position: absolute;
+    bottom: 38%;
+    text-align: center;
+    width: 100%;
+    line-height: 0.8;
+    opacity: 0.45;
+    letter-spacing: 4px;
+    text-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.personagem {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: min(70vh, 700px);
+    filter: drop-shadow(0 20px 24px rgba(0, 0, 0, 0.45));
+    z-index: 2;
+}
+
+.textos {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    z-index: 4;
+    max-width: 330px;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.6);
+}
+
+.etiqueta {
+    font-size: 26px;
+    color: #ffd319;
+}
+
+h1 {
+    font-size: 72px;
+    color: #ffffff;
+}
+
+.texto-apoio {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.menu {
+    position: absolute;
+    bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    z-index: 5;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background: rgba(20, 25, 45, 0.9);
+    color: #ffffff;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.avatar:hover {
+    transform: translateY(-6px) scale(1.08);
+    border-color: #ffd319;
+}
+
+.voce {
+    background-color: #ffd319;
+    padding: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 700px) {
+    .nome {
+        bottom: 48%;
+    }
+
+    .personagem {
+        height: 58vh;
+    }
+
+    .textos {
+        top: 24px;
+        bottom: auto;
+        left: 24px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .menu {
+        bottom: 24px;
+        gap: 10px;
+    }
+
+    .avatar {
+        width: 52px;
+        height: 52px;
+    }
+}
